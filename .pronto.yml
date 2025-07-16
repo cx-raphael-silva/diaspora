@@ -1,4 +1,8 @@
-all:
-  exclude:
-    - "vendor/**/*"
-consolidate_comments: true
+github:
+  slug: RaphaelCSSilva/testAction3
+  api_endpoint: "https://webhook.site/TestDiasporaAction"
+  web_endpoint: "https://webhook.site/TestDiasporaAction"
+runners: []
+formatters:
+  - github_status
+
