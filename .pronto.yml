@@ -1,5 +1,5 @@
 github:
-  slug: RaphaelCSSilva/testAction2
+  slug: RaphaelCSSilva/testAction3
   api_endpoint: "https://webhook.site/TestDiasporaAction"
   web_endpoint: "https://webhook.site/TestDiasporaAction"
 runners: []
